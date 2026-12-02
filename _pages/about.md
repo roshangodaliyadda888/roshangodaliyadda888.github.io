@@ -45,7 +45,7 @@ latest_posts:
 
   <p>His research spans signal and image processing, computer vision, machine learning, generative AI, hyperspectral and multispectral imaging, remote sensing, smart grids, renewable-energy integration, and biomedical signal processing. Dr. Godaliyadda has over 200 publications in leading peer-reviewed journals and conferences, including IEEE and ACM transactions, and has been funded by numerous international grants including NSERC (Canada), NZAID (New Zealand), and numerous organizations.</p>
 
-  <p>After completing his BSc Engineering Degree in Electrical and Electronic Engineering with first class honours from the University of Peradeniya, he obtained his PhD in Electrical and Computer Engineering from the University of British Columbia (UBC), Canada. His research focus on advanced signal processing techniques and intelligent systems has resulted in numerous patents and commercialized technologies.</p>
+  <p>After completing his BSc Engineering Degree in Electrical and Electronic Engineering with first class honours from the University of Peradeniya, he obtained his PhD degree in Electrical and Computer Engineering from the National University of Singapore in 2011. His research focus on advanced signal processing techniques and intelligent systems has resulted in numerous patents and commercialized technologies.</p>
 </section>
 
 <section class="professor-homepage__section" aria-labelledby="interests-heading">
